@@ -147,3 +147,9 @@ Examples:
 | `bff/services/` | BFF services (loop-guard, context-loader, …) |
 | `.openhands/context/` | ADRs, architecture, conventions, personas |
 | `docs/slices/` | Per-slice README contracts and checklists |
+
+## Ambiguity
+
+If a task is under-specified — more than one plausible interpretation, and no
+test, spec, or other artifact in the directory disambiguates it — do not edit
+code. State what is ambiguous and ask for clarification instead of guessing.
